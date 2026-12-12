@@ -7,4 +7,4 @@ This format is based on [AI-DECLARATION.md](https://ai-declaration.md/en/0.1.1).
 
 ## Notes
 
-- Google Gemini, Fumbling xpath Syntax Generator
+- [Google Gemini](https://share.gemini.google/b7TKCtHZjAHP), Fumbling xpath Syntax Generator
