@@ -1,0 +1,35 @@
+.Dd December 30, 2026
+.Dt NILE 1
+.Os
+.Sh NAME
+.Nm nile
+.Nd ebook normalizer
+.Sh SYNOPSIS
+.Nm
+[OPTIONS]
+.Ar <input.epub>
+.Sh DESCRIPTION
+.Nm
+helps ebooks render better for Kindle.
+.Sh OUTPUT
+.Ar <input.normalized.epub>
+.Sh OPTIONS
+.Fl -h
+.Pp
+Show usage menu.
+.Pp
+.Fl -v
+.Pp
+Show version banner.
+.Sh EXAMPLES
+.Bd -literal
+% nile shakespeare.epub
+.Ed
+.Sh EXIT STATUS
+.Xr style(9)
+.Sh BUGS
+.Lk https://github.com/mcandre/nile/issues "GitHub Issues"
+.Sh AUTHORS
+Andrew Pennebaker <n4jm4@pm.me>
+.Sh WWW
+.Lk https://mcandre.github.io/nile/ "Homepage"

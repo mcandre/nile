@@ -62,7 +62,7 @@ find \
     \) \
     -print0 |
     xargs -0 -n 1 \
-        tidy_up \
+        tidy \
         -qm \
         -asxhtml \
         --show-warnings false \

@@ -10,6 +10,7 @@ We follow standard, `make` based commands for performing build operations.
 * [findutils](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/find.html)
 * [Go](https://go.dev/)
 * [make](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html)
+* [mandoc](https://mandoc.bsd.lv/)
 * GNU compatible [readlink](https://www.gnu.org/software/coreutils/manual/html_node/readlink-invocation.html)
 * [ShellCheck](https://www.shellcheck.net/) 0.11.0+
 * [tidy-html5](https://github.com/htacg/tidy-html5) 5.6+
@@ -35,6 +36,12 @@ We automate engineering tasks.
 
 ```sh
 make audit
+```
+
+## Mandoc
+
+```sh
+make mandoc
 ```
 
 ## Lint

@@ -5,6 +5,7 @@
 	audit \
 	govulncheck \
 	lint \
+	mandoc \
 	shellcheck \
 	shfmt \
 	slick
@@ -20,6 +21,9 @@ lint: \
 	shellcheck \
 	shfmt \
 	slick
+
+mandoc: man/man1/nile.1
+	mandoc -T html -O style=mandoc.css man/man1/nile.1 >docs/mandoc/nile.html
 
 shellcheck:
 	stank -print0 . | \
